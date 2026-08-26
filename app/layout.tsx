@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 const TITLE = "Badge Builder: Design Custom Achievement Badges";
 const DESCRIPTION =
-  "Design beautiful achievement badges with custom icons, colors, and shapes. Download as PNG or SVG.";
+  "Design achievement badges in your browser: choose an icon, colours and shape, preview as you go, then download as PNG or SVG. Free, no account needed.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://badges.novigem.com"),
