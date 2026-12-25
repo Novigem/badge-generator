@@ -19,7 +19,7 @@ export function SiteFooter() {
             </p>
             <div className="mt-6">
               <a
-                href="https://novigem.com"
+                href="https://novigem.com/?utm_source=badges&utm_medium=referral&utm_campaign=always-on-2027-01&utm_content=home"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-2.5 text-sm font-medium text-neutral-900 shadow-md transition-all hover:shadow-lg hover:-translate-y-0.5 hover:bg-neutral-50 active:translate-y-0 active:shadow-md"
@@ -39,7 +39,7 @@ export function SiteFooter() {
           </p>
           <div className="flex items-center gap-4">
             <a
-              href="https://novigem.com"
+              href="https://novigem.com/?utm_source=badges&utm_medium=referral&utm_campaign=always-on-2027-01&utm_content=home"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-foreground rounded-full outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"

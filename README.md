@@ -94,4 +94,4 @@ Push to the `main` branch automatically triggers a production build.
 
 ## Author
 
-Built by [Novigem](https://novigem.com)
+Built by [Novigem](https://novigem.com/?utm_source=github&utm_medium=referral&utm_campaign=always-on-2027-01&utm_content=badge-readme)
