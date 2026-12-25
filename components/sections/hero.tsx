@@ -46,7 +46,7 @@ export function Hero() {
           >
             A free tool by{" "}
             <a
-              href="https://novigem.com"
+              href="https://novigem.com/?utm_source=badges&utm_medium=referral&utm_campaign=always-on-2027-01&utm_content=home"
               target="_blank"
               rel="noopener noreferrer"
               className="ml-1 text-foreground hover:underline underline-offset-4"
